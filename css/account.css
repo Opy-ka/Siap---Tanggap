@@ -1,0 +1,669 @@
+/* ====================================================================== */
+/* Global CSS Variables */
+/* ====================================================================== */
+:root {
+  --primary: #4c9dc8;
+  --bg: #f0f9ff; 
+  --secondary: #1e5b8a; 
+  --accent-blue: #82c4e7; 
+  --dark-text: #333; 
+  --medium-text: #555; 
+  --light-text: #666; 
+  --border-color: #ccc; 
+}
+
+/* ====================================================================== */
+/* Reset CSS Universal */
+/* ====================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ====================================================================== */
+/* Body Styles */
+/* ====================================================================== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: black;
+  min-height: 1000px;
+}
+
+/* ====================================================================== */
+/* Navbar */
+/* ====================================================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 7%;
+  background: linear-gradient(180deg, var(--accent-blue) 20%, var(--bg) 100%);
+  border-bottom: 3px solid var(--secondary);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.navbar .logoatas {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.navbar .navbar-logo {
+  font-size: 3rem;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--secondary);
+}
+
+.navbar .navbar-logo span {
+  color: #fff;
+  -webkit-text-stroke: 1px var(--secondary);
+}
+
+.navbar .navbar-nav {
+  display: flex;
+}
+
+.navbar .navbar-nav a {
+  color: var(--secondary);
+  display: inline-block;
+  font-size: 1.8rem;
+  margin: 0 1rem;
+}
+
+.navbar .navbar-nav a:hover {
+  color: #fff;
+}
+
+.navbar .navbar-extra {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .navbar-extra a {
+  color: var(--secondary);
+  margin-left: 1rem;
+}
+
+.navbar .navbar-extra a:hover {
+  color: #fff;
+}
+
+
+#hamburger-menu {
+  display: none;
+}
+
+#mobile-account-link {
+  display: none;
+}
+
+#profile {
+  display: inline-block;
+}
+
+/* ====================================================================== */
+/* Main Content Wrapper */
+/* ====================================================================== */
+.container {
+  background-color: #b2e0f0;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  width: 100%;
+  display: grid;
+  grid-template-areas:
+    "header-title"
+    "account-info"
+    "report-btn"
+    "report-history"; 
+  grid-template-rows: auto 1fr auto auto; 
+  gap: 30px;
+  position: relative;
+  margin-top: 150px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container header {
+  text-align: center;
+  grid-area: header-title;
+}
+
+.container header h1 {
+  color: var(--dark-text);
+  font-size: 2.2em;
+  margin: 0;
+}
+
+.account-info-section {
+  grid-area: account-info;
+  display: grid;
+  gap: 40px;
+  align-items: start;
+  grid-template-columns: 1fr 2fr; 
+}
+
+/* Profile Section Styles */
+.profile-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.profile-icon-wrapper {
+  background-color: var(--secondary); 
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+}
+
+.profile-icon-wrapper .fas.fa-user-circle {
+  font-size: 130px;
+  color: var(--primary); 
+  line-height: 1;
+}
+
+.profile-icon-wrapper img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Form Section Styles */
+.form-section {
+  padding-top: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: var(--medium-text);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"] {
+  width: calc(100% - 20px);
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1em;
+  color: var(--dark-text);
+  background-color: #fff;
+}
+
+/* Report Button Styles */
+.report-button-wrapper {
+  grid-area: report-btn;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.report-button {
+  background-color: var(--primary); 
+  color: #fff; 
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.report-button:hover {
+  background-color: var(--secondary);
+}
+
+/* ====================================================================== */
+/* Riwayat Laporan Section */
+/* ====================================================================== */
+.report-history-section {
+  background-color: #fff; /* Latar belakang putih */
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow yang sama */
+  grid-area: report-history; /* Menempatkan di area report-history */
+}
+
+.report-history-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.report-history-header h1 {
+  color: var(--dark-text);
+  font-size: 2.2em;
+}
+
+.report-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table thead {
+  background-color: var(--primary); 
+}
+
+table th {
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  color: #fff; 
+  border: 1px solid var(--secondary); 
+}
+
+table td {
+  padding: 12px 15px;
+  text-align: center;
+  color: var(--light-text);
+  border: 1px solid var(--border-color);
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f7f7f7;
+}
+
+/* ====================================================================== */
+/* Footer */
+/* ====================================================================== */
+.new-footer {
+  background-color: var(--bg);
+  color: var(--secondary);
+  padding: 4rem 7% 2rem;
+  text-align: center;
+  font-size: 1.4rem;
+  margin-top: 50px;
+}
+
+.footer-socials {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--secondary);
+}
+
+.footer-socials a {
+  color: var(--secondary);
+  margin: 0 1rem;
+  font-size: 2.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: var(--primary);
+}
+
+.footer-main-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.footer-column {
+  padding: 1rem;
+}
+
+.footer-column h4 {
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.footer-logo-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.footer-copyright {
+  font-size: 1.2rem;
+  color: #777;
+  line-height: 1.5;
+}
+
+.footer-copyright span {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-links li a {
+  color: var(--secondary);
+  font-size: 1.4rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links li a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.footer-contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-contact-info li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  color: var(--secondary);
+}
+
+.footer-contact-info li i {
+  width: 18px;
+  height: 18px;
+  margin-right: 0.8rem;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+/* ====================================================================== */
+/* Media Queries */
+/* ====================================================================== */
+
+/* Laptop */
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* Tablet (768px) */
+@media (max-width: 768px) {
+  html {
+    font-size: 62.5%;
+  }
+
+  /* Navbar Adjustments */
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: var(--secondary);
+    width: 30rem;
+    height: 100vh;
+    transition: 0.3s;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem;
+    box-shadow: -5px 0 10px rgba(0, 0, 0, 0.3);
+  }
+  .navbar .navbar-nav.active {
+    right: 0;
+  }
+  .navbar .navbar-nav a {
+    color: #fff;
+    display: block;
+    margin: 1.5rem 0;
+    padding: 0.5rem;
+    font-size: 2rem;
+  }
+
+ 
+  #hamburger-menu {
+    display: inline-block;
+  }
+  
+  #profile {
+    display: none;
+  }
+  
+  #mobile-account-link {
+    display: block;
+    color: #fff;
+    margin-top: 2rem;
+    font-weight: 700;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 1.5rem;
+  }
+
+  /* Container Informasi Akun Adjustments for Tablet */
+  .container {
+    padding: 25px;
+    max-width: 700px;
+    grid-template-areas:
+      "header-title"
+      "account-info"
+      "report-btn"
+      "report-history";
+    grid-template-columns: 1fr; 
+  }
+
+  .container header h1 {
+    font-size: 2em;
+  }
+
+  .account-info-section {
+    grid-template-columns: 1fr 2fr; 
+    gap: 30px;
+  }
+
+  .profile-icon-wrapper {
+    width: 120px;
+    height: 120px;
+    padding: 30px;
+  }
+
+  .profile-icon-wrapper .fas.fa-user-circle {
+    font-size: 100px;
+  }
+
+  .form-group input {
+    font-size: 0.95em;
+  }
+
+  .report-button {
+    padding: 10px 20px;
+    font-size: 0.9em;
+  }
+
+  /* Footer Adjustments */
+  .new-footer {
+    padding: 3rem 5% 1.5rem;
+  }
+  .footer-main-content {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1.5rem;
+  }
+  .footer-column h4 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+  }
+  .footer-links li a,
+  .footer-contact-info li {
+    font-size: 1.3rem;
+  }
+  .footer-logo {
+    width: 60px;
+  }
+  .footer-copyright {
+    font-size: 1.1rem;
+  }
+}
+
+/* Handphone */
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+
+  /* Navbar Adjustments */
+  .navbar .navbar-logo {
+    font-size: 2.5rem;
+  }
+  #hamburger-menu svg {
+    width: 20px;
+    height: 20px;
+  }
+  #mobile-account-link {
+    font-size: 1.8rem;
+  }
+
+  /* Container Informasi Akun Adjustments for Handphone */
+  .container {
+    padding: 20px;
+    border-radius: 10px;
+    gap: 20px;
+    grid-template-areas:
+      "header-title"
+      "account-info"
+      "report-btn"
+      "report-history";
+    grid-template-rows: auto auto auto auto; 
+  }
+
+  .container header h1 {
+    font-size: 1.8em;
+  }
+
+  .account-info-section {
+    display: block; 
+    grid-area: unset; 
+  }
+
+  .profile-section {
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .profile-icon-wrapper {
+    width: 100px;
+    height: 100px;
+    padding: 25px;
+  }
+
+  .profile-icon-wrapper .fas.fa-user-circle {
+    font-size: 80px;
+  }
+
+  .form-section {
+    padding-top: 0;
+  }
+
+  .form-group {
+    margin-bottom: 15px;
+  }
+
+  .form-group label {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+  }
+
+  .form-group input {
+    padding: 8px;
+    font-size: 0.85em;
+  }
+
+  .report-button-wrapper {
+    justify-content: center;
+    margin-top: 15px;
+  }
+
+  .report-button {
+    width: 100%;
+    max-width: 250px;
+    padding: 10px 15px;
+    font-size: 0.9em;
+  }
+
+  /* Footer Adjustments */
+  .new-footer {
+    padding: 2rem 4% 1rem;
+  }
+  .footer-socials {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+  .footer-socials a {
+    font-size: 2rem;
+    margin: 0 0.8rem;
+  }
+  .footer-main-content {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: center;
+  }
+  .footer-column {
+    padding: 0.5rem;
+    border-bottom: 1px solid #f0f0f0;
+    margin-bottom: 1rem;
+  }
+  .footer-column:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+  .footer-column h4 {
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+  }
+  .footer-logo-column {
+    align-items: center;
+  }
+  .footer-logo {
+    width: 50px;
+  }
+  .footer-links li a,
+  .footer-contact-info li {
+    font-size: 1.2rem;
+  }
+  .footer-contact-info li {
+    justify-content: center;
+  }
+}

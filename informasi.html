@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informasi - SiaGap</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/account.css" /> 
+    <link rel="stylesheet" href="css/informasi.css" /> 
+</head>
+<body>
+    <nav class="navbar">
+        <img src="img/logo-cust01.PNG" alt="logopro" class="logoatas">
+        <a href="index.html" class="navbar-logo">Sia<span>Gap</span></a>
+
+        <div class="navbar-nav">
+            <a href="index.html#Home">Beranda</a>
+            <a href="index.html#layanan">Layanan</a>
+            <a href="informasi.html">Terbaru</a> 
+            <a href="index.html#informasi-penting">informasi</a>
+            <a href="account.html" id="mobile-account-link">Akun</a>
+        </div>
+        <div class="navbar-extra">
+            <a href="account.html" id="profile"><i data-feather="user"></i></a> 
+            <a href="#" id="hamburger-menu" class="account-toggle">
+                <i data-feather="menu"></i>
+            </a>
+        </div>
+    </nav>
+    <main class="new-page-container info-page-content">
+        <h2>Kategori Informasi</h2>
+        <div class="kategori-informasi">
+            <button class="kategori-btn active" data-target="cuaca">Cuaca</button>
+            <button class="kategori-btn" data-target="lalu-lintas">Lalu Lintas</button>
+            <button class="kategori-btn" data-target="berita-terkini">Berita Terkini</button>
+        </div>
+
+        <div class="info-display-area">
+            <section id="cuaca" class="info-content-section active">
+                <h3>Informasi Cuaca Terkini</h3>
+                <div class="cuaca-cards-container">
+                    <div class="cuaca-card">
+                        <div class="icon">☀️</div>
+                        <div class="kota">Pagi</div>
+                        <div class="kondisi">Cerah Berawan</div>
+                        <div class="suhu">Suhu: 28°C</div>
+                        <div class="hujan">Hujan: 10%</div>
+                    </div>
+                    <div class="cuaca-card">
+                        <div class="icon">🌤️</div>
+                        <div class="kota">Siang</div>
+                        <div class="kondisi">Cerah</div>
+                        <div class="suhu">Suhu: 30°C</div>
+                        <div class="hujan">Hujan: 5%</div>
+                    </div>
+                    <div class="cuaca-card">
+                        <div class="icon">🌧️</div>
+                        <div class="kota">Sore</div>
+                        <div class="kondisi">Hujan Ringan</div>
+                        <div class="suhu">Suhu: 22°C</div>
+                        <div class="hujan">Hujan: 60%</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="lalu-lintas" class="info-content-section">
+                <h3>Informasi Lalu Lintas Terkini</h3>
+                <ul class="list-informasi">
+                    <li>Jl. Soekarno-Hatta terpantau padat merayap arah Dinoyo. <span class="sumber">Sumber: Pantauan CCTV Dishub, 10 menit lalu</span></li>
+                    <li>Kecelakaan tunggal di Jl. Veteran, sudah dalam penanganan. <span class="sumber">Sumber: Laporan Warga, 5 menit lalu</span></li>
+                    <li>Pengalihan arus di sekitar Alun-Alun Kota karena ada acara. <span class="sumber">Sumber: Polres Malang Kota, 30 menit lalu</span></li>
+                    <li>Perbaikan jalan di Jl. Kawi, harap cari jalur alternatif. <span class="sumber">Sumber: Dinas PU, 1 jam lalu</span></li>
+                </ul>
+            </section>
+
+            <section id="berita-terkini" class="info-content-section">
+                <h3>Berita Terkini</h3>
+                <ul class="list-informasi">
+                    <li>Festival Kuliner Nusantara akan digelar di Lapangan Rampal akhir pekan ini. <span class="sumber">MalangTimes - 2 jam lalu</span></li>
+                    <li>Pemkot Malang raih penghargaan Kota Cerdas dari Kementerian. <span class="sumber">Radar Malang - 1 jam lalu</span></li>
+                    <li>Peningkatan kasus DBD, warga diimbau untuk PSN. <span class="sumber">Dinas Kesehatan - Hari ini</span></li>
+                    <li>Jadwal SIM Keliling Kota Malang untuk minggu ini telah dirilis. <span class="sumber">Satlantas Polresta Malang - Kemarin</span></li>
+                </ul>
+            </section>
+        </div>
+    </main>
+    <footer class="new-footer">
+        <div class="footer-socials">
+            <a href="https://www.instagram.com/gopiik_/"><i data-feather="instagram"></i></a>
+            <a href="http://wa.me/+6285216079501"><i data-feather="message-circle"></i></a>
+            <a href="https://www.instagram.com/gopiik_/"><i data-feather="facebook"></i></a>
+            <a href="https://www.instagram.com/gopiik_/"><i data-feather="twitter"></i></a>
+        </div>
+        <div class="footer-main-content">
+            <div class="footer-column footer-logo-column">
+                <img src="img/logo-cust01.PNG" alt="SiaGap Logo" class="footer-logo">
+                <p class="footer-copyright">Sia<span>Gap</span>. &copy; 2025. <br>@gopiik</p>
+            </div>
+            <div class="footer-column">
+                <h4>TENTANG KAMI</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Profil Perusahaan</a></li>
+                    <li><a href="#">Tim Kami</a></li>
+                    <li><a href="#">Karir</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>BANTUAN</h4>
+                <ul class="footer-links">
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Panduan Pengguna</a></li>
+                    <li><a href="#">Pusat Dukungan</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>KONTAK</h4>
+                <ul class="footer-contact-info">
+                    <li><i data-feather="mail"></i> Email: info@siagap.com</li>
+                    <li><i data-feather="phone"></i> Telepon: (0341) 123456</li>
+                    <li><i data-feather="map-pin"></i> Alamat: Jl. Contoh No. 123, Malang, ID</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>KEBIJAKAN</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                    <li><a href="#">Syarat Layanan</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        feather.replace();
+    </script>
+
+    <script src="js/script.js"></script>
+
+   
+</body>
+</html>

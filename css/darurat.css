@@ -1,0 +1,711 @@
+/* ====================================================================== */
+/* Global CSS Variables */
+/* ====================================================================== */
+:root {
+  --primary: #4c9dc8;
+  --bg: #f0f9ff;
+  --secondary: #1e5b8a;
+  --accent-blue: #82c4e7;
+  --dark-text: #333;
+  --medium-text: #555;
+  --light-text: #666;
+  --border-color: #ccc;
+  --primary-rgb: 76, 157, 200; 
+}
+
+/* ====================================================================== */
+/* Reset CSS Universal */
+/* ====================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ====================================================================== */
+/* Body Styles */
+/* ====================================================================== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: black;
+  min-height: 1000px;
+}
+
+/* ====================================================================== */
+/* Navbar */
+/* ====================================================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 7%;
+  background: linear-gradient(180deg, var(--accent-blue) 20%, var(--bg) 100%);
+  border-bottom: 3px solid var(--secondary);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.navbar .logoatas {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.navbar .navbar-logo {
+  font-size: 3rem;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--secondary);
+}
+
+.navbar .navbar-logo span {
+  color: #fff;
+  -webkit-text-stroke: 1px var(--secondary);
+}
+
+.navbar .navbar-nav {
+  display: flex;
+}
+
+.navbar .navbar-nav a {
+  color: var(--secondary);
+  display: inline-block;
+  font-size: 1.8rem;
+  margin: 0 1rem;
+}
+
+.navbar .navbar-nav a:hover {
+  color: #fff;
+}
+
+.navbar .navbar-extra {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .navbar-extra a {
+  color: var(--secondary);
+  margin-left: 1rem;
+}
+
+.navbar .navbar-extra a:hover {
+  color: #fff;
+}
+
+#hamburger-menu {
+  display: none;
+}
+
+#mobile-account-link {
+  display: none;
+}
+
+#profile {
+  display: inline-block;
+}
+
+/* ====================================================================== */
+/* Main Content Wrapper */
+/* ====================================================================== */
+.container {
+  background-color: #b2e0f0;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  width: 100%;
+  gap: 30px;
+  position: relative;
+  margin-top: 150px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.new-page-container {
+  display: block; 
+  grid-template-areas: unset;
+  grid-template-rows: unset; 
+  margin-bottom: 50px;
+}
+
+.container header {
+  text-align: center;
+  grid-area: header-title;
+}
+
+.container header h1 {
+  color: var(--dark-text);
+  font-size: 2.2em;
+  margin: 0;
+}
+
+
+/* ====================================================================== */
+/* Halaman Form Laporan Darurat (Baru) */
+/* ====================================================================== */
+.emergency-report-form-card {
+  background-color: #ffffff; 
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px; 
+}
+
+.emergency-report-form-card .form-group {
+  margin-bottom: 25px;
+}
+
+.emergency-report-form-card label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: var(--secondary);
+  font-size: 1.1em;
+}
+
+.emergency-report-form-card input[type="text"],
+.emergency-report-form-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1em;
+  color: var(--dark-text);
+  background-color: #fcfcfc;
+}
+
+.emergency-report-form-card input[type="text"]::placeholder,
+.emergency-report-form-card textarea::placeholder {
+  color: var(--light-text);
+  opacity: 0.7;
+}
+
+.emergency-report-form-card input[type="text"]:focus,
+.emergency-report-form-card textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.2);
+  outline: none;
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 250px;
+  background-color: #e0e0e0; 
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--medium-text);
+  font-size: 1.2em;
+  text-align: center;
+}
+
+.form-submit-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.button-submit {
+  background-color: var(--primary);
+  color: #fff;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 30px; 
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.button-submit:hover {
+  background-color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+/* ====================================================================== */
+/* Footer */
+/* ====================================================================== */
+.new-footer {
+  background-color: var(--bg);
+  color: var(--secondary);
+  padding: 4rem 7% 2rem;
+  text-align: center;
+  font-size: 1.4rem;
+  margin-top: 50px;
+}
+
+.footer-socials {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--secondary);
+}
+
+.footer-socials a {
+  color: var(--secondary);
+  margin: 0 1rem;
+  font-size: 2.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: var(--primary);
+}
+
+.footer-main-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.footer-column {
+  padding: 1rem;
+}
+
+.footer-column h4 {
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.footer-logo-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.footer-copyright {
+  font-size: 1.2rem;
+  color: #777;
+  line-height: 1.5;
+}
+
+.footer-copyright span {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-links li a {
+  color: var(--secondary);
+  font-size: 1.4rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links li a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.footer-contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-contact-info li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  color: var(--secondary);
+}
+
+.footer-contact-info li i {
+  width: 18px;
+  height: 18px;
+  margin-right: 0.8rem;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+/* ====================================================================== */
+/* Media Queries */
+/* ====================================================================== */
+
+/* Laptop */
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* Tablet (768px) */
+@media (max-width: 768px) {
+  html {
+    font-size: 62.5%;
+  }
+
+  /* Navbar Adjustments */
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: var(--secondary);
+    width: 30rem;
+    height: 100vh;
+    transition: 0.3s;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem;
+    box-shadow: -5px 0 10px rgba(0, 0, 0, 0.3);
+  }
+  .navbar .navbar-nav.active {
+    right: 0;
+  }
+  .navbar .navbar-nav a {
+    color: #fff;
+    display: block;
+    margin: 1.5rem 0;
+    padding: 0.5rem;
+    font-size: 2rem;
+  }
+
+  #hamburger-menu {
+    display: inline-block;
+  }
+
+  #profile {
+    display: none;
+  }
+
+  #mobile-account-link {
+    display: block;
+    color: #fff;
+    margin-top: 2rem;
+    font-weight: 700;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 1.5rem;
+  }
+
+  /* Container Informasi Akun Adjustments for Tablet */
+  .container {
+    padding: 25px;
+    max-width: 700px;
+    /* Hanya aktifkan grid untuk halaman akun */
+    grid-template-areas:
+      "header-title"
+      "account-info"
+      "report-btn"
+      "report-history";
+    grid-template-columns: 1fr;
+  }
+
+  /* Override container grid untuk halaman baru (detail laporan & form darurat) */
+  .new-page-container {
+    display: block; 
+    grid-template-areas: unset;
+    grid-template-rows: unset;
+  }
+
+  .container header h1 {
+    font-size: 2em;
+  }
+
+  .account-info-section {
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+  }
+
+  .profile-icon-wrapper {
+    width: 120px;
+    height: 120px;
+    padding: 30px;
+  }
+
+  .profile-icon-wrapper .fas.fa-user-circle {
+    font-size: 100px;
+  }
+
+  .form-group input {
+    font-size: 0.95em;
+  }
+
+  .report-button {
+    padding: 10px 20px;
+    font-size: 0.9em;
+  }
+
+  /* Halaman Detail Laporan - Tablet */
+  .report-detail-card {
+    padding: 20px;
+    gap: 15px;
+  }
+  .detail-label {
+    font-size: 1em;
+  }
+  .detail-value {
+    font-size: 0.9em;
+  }
+  .image-gallery img {
+    width: 80px;
+    height: 80px;
+  }
+  .action-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  .action-buttons button {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  /* Halaman Form Laporan Darurat - Tablet */
+  .emergency-report-form-card {
+    padding: 20px;
+  }
+  .emergency-report-form-card label {
+    font-size: 1em;
+  }
+  .emergency-report-form-card input[type="text"],
+  .emergency-report-form-card textarea {
+    padding: 10px;
+    font-size: 0.95em;
+  }
+  .map-placeholder {
+    height: 200px;
+    font-size: 1em;
+  }
+  .button-submit {
+    padding: 12px 30px;
+    font-size: 1.1em;
+  }
+
+  /* Footer Adjustments */
+  .new-footer {
+    padding: 3rem 5% 1.5rem;
+  }
+  .footer-main-content {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1.5rem;
+  }
+  .footer-column h4 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+  }
+  .footer-links li a,
+  .footer-contact-info li {
+    font-size: 1.3rem;
+  }
+  .footer-logo {
+    width: 60px;
+  }
+  .footer-copyright {
+    font-size: 1.1rem;
+  }
+}
+
+/* Handphone (450px) */
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+
+  /* Navbar Adjustments */
+  .navbar .navbar-logo {
+    font-size: 2.5rem;
+  }
+  #hamburger-menu svg {
+    width: 20px;
+    height: 20px;
+  }
+  #mobile-account-link {
+    font-size: 1.8rem;
+  }
+
+  /* Container Informasi Akun Adjustments for Handphone */
+  .container {
+    padding: 20px;
+    border-radius: 10px;
+    gap: 20px;
+    /* Hanya aktifkan grid untuk halaman akun */
+    grid-template-areas:
+      "header-title"
+      "account-info"
+      "report-btn"
+      "report-history";
+    grid-template-rows: auto auto auto auto;
+  }
+
+  /* Override container grid untuk halaman baru (detail laporan & form darurat) */
+  .new-page-container {
+    display: block;
+    grid-template-areas: unset;
+    grid-template-rows: unset;
+  }
+
+  .container header h1 {
+    font-size: 1.8em;
+  }
+
+  .account-info-section {
+    display: block;
+    grid-area: unset;
+  }
+
+  .profile-section {
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .profile-icon-wrapper {
+    width: 100px;
+    height: 100px;
+    padding: 25px;
+  }
+
+  .profile-icon-wrapper .fas.fa-user-circle {
+    font-size: 80px;
+  }
+
+  .form-section {
+    padding-top: 0;
+  }
+
+  .form-group {
+    margin-bottom: 15px;
+  }
+
+  .form-group label {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+  }
+
+  .form-group input {
+    padding: 8px;
+    font-size: 0.85em;
+  }
+
+  .report-button-wrapper {
+    justify-content: center;
+    margin-top: 15px;
+  }
+
+  .report-button {
+    width: 100%;
+    max-width: 250px;
+    padding: 10px 15px;
+    font-size: 0.9em;
+  }
+
+  /* Halaman Detail Laporan - Handphone */
+  .report-detail-card {
+    padding: 15px;
+    grid-template-columns: 1fr;
+  }
+  .detail-group.full-width {
+    grid-column: auto;
+  }
+  .detail-label {
+    font-size: 0.95em;
+  }
+  .detail-value {
+    font-size: 0.85em;
+  }
+  .image-gallery {
+    justify-content: center;
+  }
+  .image-gallery img {
+    width: 70px;
+    height: 70px;
+  }
+
+  /* Halaman Form Laporan Darurat - Handphone */
+  .emergency-report-form-card {
+    padding: 15px;
+  }
+  .emergency-report-form-card label {
+    font-size: 0.95em;
+  }
+  .emergency-report-form-card input[type="text"],
+  .emergency-report-form-card textarea {
+    padding: 8px;
+    font-size: 0.85em;
+  }
+  .map-placeholder {
+    height: 150px;
+    font-size: 0.9em;
+  }
+  .button-submit {
+    padding: 10px 25px;
+    font-size: 1em;
+    width: 90%;
+  }
+
+  /* Footer Adjustments */
+  .new-footer {
+    padding: 2rem 4% 1rem;
+  }
+  .footer-socials {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+  .footer-socials a {
+    font-size: 2rem;
+    margin: 0 0.8rem;
+  }
+  .footer-main-content {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: center;
+  }
+  .footer-column {
+    padding: 0.5rem;
+    border-bottom: 1px solid #f0f0f0;
+    margin-bottom: 1rem;
+  }
+  .footer-column:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+  .footer-column h4 {
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+  }
+  .footer-logo-column {
+    align-items: center;
+  }
+  .footer-logo {
+    width: 50px;
+  }
+  .footer-links li a,
+  .footer-contact-info li {
+    font-size: 1.2rem;
+  }
+  .footer-contact-info li {
+    justify-content: center;
+  }
+}

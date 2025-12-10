@@ -1,0 +1,585 @@
+:root {
+  --primary: #4C9DC8; 
+  --bg: #F0F9FF; 
+  --secondary: #1E5B8A;
+  --accent-blue: #82C4E7; 
+}
+
+/* Reset CSS Universal */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: black;
+  min-height: 500px; 
+}
+
+/* --- Navbar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 7%;
+  background: linear-gradient(180deg, var(--accent-blue) 20%, var(--bg) 100%);
+  border-bottom: 3px solid var(--secondary);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.navbar .logoatas {
+  border-radius: 50%;
+  width: 50px; 
+  height: 50px;
+  object-fit: cover; 
+}
+
+.navbar .navbar-logo {
+  font-size: 3rem;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--secondary);
+}
+
+.navbar .navbar-logo span {
+  color: #fff;
+  -webkit-text-stroke: 1px var(--secondary);
+}
+
+.navbar .navbar-nav {
+  display: flex; 
+}
+
+.navbar .navbar-nav a {
+  color: var(--secondary);
+  display: inline-block;
+  font-size: 1.8rem;
+  margin: 0 1rem;
+}
+
+.navbar .navbar-nav a:hover {
+  color: #fff;
+}
+
+.navbar .navbar-extra {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .navbar-extra a {
+  color: var(--secondary);
+  margin-left: 1rem;
+}
+
+.navbar .navbar-extra a:hover {
+  color: #fff;
+}
+
+
+#hamburger-menu {
+  display: none;
+}
+
+#mobile-account-link {
+    display: none;
+}
+
+#profile {
+    display: inline-block;
+}
+
+/* isi */
+
+.layanan-cepat {
+  padding: 0rem 7% 5rem;
+  background-color: var(--bg);
+  color: var(--primary);
+  text-align: center;
+}
+
+.layanan-cepat h2 {
+  font-size: 3.3rem;
+  margin-bottom: 3rem;
+}
+
+.layanan-cepat h2 span {
+  color: #fff;
+  padding: 10px;
+  -webkit-text-stroke: 1px var(--primary);
+}
+
+.layanan-cepat .row {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  justify-items: center;
+  align-items: center;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.service-box {
+  background-color: var(--accent-blue);
+  padding: 1.5rem;
+  border-radius: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #333;
+  text-decoration: none;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 1 / 1;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.service-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.service-icon {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.service-box h3 {
+  font-size: 1.6rem;
+  margin: 0;
+  font-weight: 400;
+}
+.new-page-container {
+    margin-top: 100px; 
+    padding-bottom: 50px; 
+
+}
+
+
+/* --- Footer --- */
+.new-footer {
+  background-color: #f0f9ff;
+  color: var(--secondary);
+  padding: 4rem 7% 2rem;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.footer-socials {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--secondary);
+}
+
+.footer-socials a {
+  color: var(--secondary);
+  margin: 0 1rem;
+  font-size: 2.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: var(--primary);
+}
+
+.footer-main-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.footer-column {
+  padding: 1rem;
+}
+
+.footer-column h4 {
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.footer-logo-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.footer-copyright {
+  font-size: 1.2rem;
+  color: #777;
+  line-height: 1.5;
+}
+
+.footer-copyright span {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-links li a {
+  color: var(--secondary);
+  font-size: 1.4rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links li a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.footer-contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-contact-info li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  color: var(--secondary);
+}
+
+.footer-contact-info li i {
+  width: 18px;
+  height: 18px;
+  margin-right: 0.8rem;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+/* --- Media Queries --- */
+
+/* Laptop */
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* Tablet (768px) */
+@media (max-width: 768px) {
+  html {
+    font-size: 62%;
+  }
+
+  /* Navbar Adjustments */
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: var(--secondary);
+    width: 30rem;
+    height: 100vh;
+    transition: 0.3s;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem;
+    box-shadow: -5px 0 10px rgba(0, 0, 0, 0.3);
+  }
+  .navbar .navbar-nav.active {
+    right: 0; 
+  }
+  .navbar .navbar-nav a {
+    color: #fff;
+    display: block;
+    margin: 1.5rem 0;
+    padding: 0.5rem;
+    font-size: 2rem;
+  }
+
+  #hamburger-menu {
+    display: inline-block;
+  }
+  
+  #profile {
+    display: none;
+  }
+  
+  .navbar-extra .account-text { /* Ini tidak lagi relevan karena teks "Akun" sudah di dalam .navbar-nav */
+    display: none;
+  }
+  
+  #mobile-account-link {
+      display: block;
+      color: #fff;
+      margin-top: 2rem;
+      font-weight: 700;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      padding-top: 1.5rem;
+  }
+
+  /* isi **/
+
+  .layanan-cepat h2 {
+    font-size: 2.8rem;
+  }
+  .service-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+  }
+  .service-box {
+    max-width: 180px;
+    padding: 1.2rem;
+  }
+  .service-icon {
+    width: 60px;
+    height: 60px;
+  }
+  .service-box h3 {
+    font-size: 1.5rem;
+  }
+
+  .new-page-container {
+    margin-top: 150px; /* Sesuaikan agar tidak tertutup navbar */
+    padding-bottom: 50px; /* Beri jarak ke footer */
+    /* Anda mungkin juga ingin mengatur max-width atau width 100% jika tidak diatur di body/container */
+}
+
+/* Pastikan gaya .layanan-cepat tetap ada dan berfungsi */
+.layanan-cepat {
+  padding: 8rem 7% 5rem; /* Sesuaikan padding agar tidak terlalu mepet dengan navbar jika ini halaman utama */
+  background-color: var(--bg);
+  color: var(--primary);
+  text-align: center;
+}
+
+.layanan-cepat h2 {
+  font-size: 3.3rem;
+  margin-bottom: 3rem;
+}
+
+.layanan-cepat h2 span {
+  color: #fff;
+  padding: 10px;
+  -webkit-text-stroke: 1px var(--primary);
+}
+
+.layanan-cepat .row {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Default 4 kolom */
+  gap: 2rem;
+  justify-items: center;
+  align-items: center;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.service-box {
+  background-color: var(--accent-blue);
+  padding: 1.5rem;
+  border-radius: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #333;
+  text-decoration: none;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 1 / 1;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.service-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.service-icon {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.service-box h3 {
+  font-size: 1.6rem;
+  margin: 0;
+  font-weight: 400;
+}
+
+  /* Footer Adjustments */
+  .new-footer {
+    padding: 3rem 5% 1.5rem;
+  }
+  .footer-main-content {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1.5rem;
+  }
+  .footer-column h4 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+  }
+  .footer-links li a,
+  .footer-contact-info li {
+    font-size: 1.3rem;
+  }
+  .footer-logo {
+    width: 60px;
+  }
+  .footer-copyright {
+    font-size: 1.1rem;
+  }
+
+}
+
+/* Handphone  */
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+
+  /* Navbar Adjustments */
+  .navbar .navbar-logo {
+    font-size: 2.5rem;
+  }
+  #hamburger-menu svg {
+    width: 20px;
+    height: 20px;
+  }
+  #mobile-account-link {
+    font-size: 1.8rem;
+  }
+
+  /* isi */
+
+  .layanan-cepat h2 {
+    font-size: 2.5rem;
+  }
+  .service-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1rem;
+  }
+  .service-box {
+    max-width: 120px;
+    padding: 0.8rem;
+  }
+  .service-icon {
+    width: 50px;
+    height: 50px;
+  }
+  .service-box h3 {
+    font-size: 1.2rem;
+  }
+
+  .layanan-cepat h2 {
+    font-size: 2.5rem;
+  }
+  .service-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); /* Bisa 2 kolom di HP */
+    gap: 1rem;
+  }
+  .service-box {
+    max-width: 120px;
+    padding: 0.8rem;
+  }
+  .service-icon {
+    width: 50px;
+    height: 50px;
+  }
+  .service-box h3 {
+    font-size: 1.2rem;
+  }
+
+  /* Footer Adjustments */
+  .new-footer {
+    padding: 2rem 4% 1rem;
+  }
+  .footer-socials {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+  .footer-socials a {
+    font-size: 2rem;
+    margin: 0 0.8rem;
+  }
+  .footer-main-content {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: center;
+  }
+  .footer-column {
+    padding: 0.5rem;
+    border-bottom: 1px solid #f0f0f0;
+    margin-bottom: 1rem;
+  }
+  .footer-column:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+  .footer-column h4 {
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+  }
+  .footer-logo-column {
+    align-items: center;
+  }
+  .footer-logo {
+    width: 50px;
+  }
+  .footer-links li a,
+  .footer-contact-info li {
+    font-size: 1.2rem;
+  }
+  .footer-contact-info li {
+    justify-content: center;
+  }
+
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SiaGap</title>
+
+   
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap" rel="stylesheet">
+
+  
+    <!-- navbar start  -->
+    <nav class="navbar">
+      <img src="img/logo-cust01.PNG" alt="logopro" class="logoatas">
+      <a href="#" class="navbar-logo">Sia<span>Gap</span></a>
+
+      <div class="navbar-nav">
+        <a href="index.html#Home">Beranda</a>
+        <a href="index.html#layanan">Layanan</a>
+        <a href="index.html#informasi-realtime">Terbaru</a>
+        <a href="index.html#informasi-penting">Informasi</a>
+        <a href="account.html" id="mobile-account-link">Akun</a>
+      </div>
+      <div class="navbar-extra">
+  <a href="account.html" id="profile"><i data-feather="user"></i></a> 
+  
+  <a href="#" id="hamburger-menu" class="account-toggle">
+    <i data-feather="menu"></i>
+    </a>
+</div>
+
+    </nav>
+    <!-- navbar end -->
+
+
+    <!-- isi nya -->
+
+<div class="container new-page-container">
+  <header>
+    <h1>Laporkan Kejadian Darurat</h1>
+  </header>
+
+  <div class="emergency-report-form-card">
+    <form>
+      <div class="form-group">
+        <label for="jenisKejadian">Jenis Kejadian:</label>
+        <input
+          type="text"
+          id="jenisKejadian"
+          name="jenisKejadian"
+          placeholder="Pilih jenis kejadian (Kebakaran, Kecelakaan, dll)"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="lokasiKejadian">Lokasi:</label>
+        <input
+          type="text"
+          id="lokasiKejadian"
+          name="lokasiKejadian"
+          placeholder="Masukkan alamat detail lokasi kejadian"
+        />
+      </div>
+
+      <div class="form-group map-placeholder-group">
+        <label>Peta Lokasi:</label>
+        <div class="map-placeholder">
+          Peta Lokasi
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="deskripsiKejadian">Deskripsi Kejadian:</label>
+        <textarea
+          id="deskripsiKejadian"
+          name="deskripsiKejadian"
+          rows="5"
+          placeholder="Jelaskan detail kejadian..."
+        ></textarea>
+      </div>
+
+      <div class="form-submit-wrapper">
+        <button type="submit" class="button-submit">Kirim Laporan</button>
+      </div>
+    </form>
+  </div>
+</div>
+  
+
+
+    <!-- footer start -->
+<footer class="new-footer">
+  <div class="footer-socials">
+    <a href="https://www.instagram.com/gopiik_/"><i data-feather="instagram"></i></a>
+    <a href="http://wa.me/+6285216079501"><i data-feather="message-circle"></i></a>
+    <a href="https://www.instagram.com/gopiik_/"><i data-feather="facebook"></i></a>
+    <a href="https://www.instagram.com/gopiik_/"><i data-feather="twitter"></i></a>
+  </div>
+
+  <div class="footer-main-content">
+    <div class="footer-column footer-logo-column">
+      <img src="img/logo-cust01.PNG" alt="SiaGap Logo" class="footer-logo">
+      <p class="footer-copyright">Sia<span>Gap</span>. &copy; 2025. <br>@gopiik</p>
+    </div>
+
+    <div class="footer-column">
+      <h4>TENTANG KAMI</h4>
+      <ul class="footer-links">
+        <li><a href="#">Profil Perusahaan</a></li>
+        <li><a href="#">Tim Kami</a></li>
+        <li><a href="#">Karir</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>BANTUAN</h4>
+      <ul class="footer-links">
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Panduan Pengguna</a></li>
+        <li><a href="#">Pusat Dukungan</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>KONTAK</h4>
+      <ul class="footer-contact-info">
+        <li><i data-feather="mail"></i> Email: info@siagap.com</li>
+        <li><i data-feather="phone"></i> Telepon: (0341) 123456</li>
+        <li><i data-feather="map-pin"></i> Alamat: Jl. Contoh No. 123, Malang, ID</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>KEBIJAKAN</h4>
+      <ul class="footer-links">
+        <li><a href="#">Kebijakan Privasi</a></li>
+        <li><a href="#">Syarat Layanan</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<!-- footer end -->
+
+     <!-- my javascript -->
+    <script src="js/script.js"></script>
+    
+    <!-- my style -->
+    <link rel="stylesheet" href="css/darurat.css" />
+  </head>
+  <!-- feather icon -->
+  <script src="https://unpkg.com/feather-icons"></script>
+  <body>
+    
+    <script>
+      feather.replace();
+    </script>
+    
+    
+  </body>
+</html>
